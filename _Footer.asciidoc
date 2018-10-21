@@ -1,5 +1,5 @@
 How to invite the bot? Use this link, https://discordapp.com/oauth2/authorize?client_id=315852031409782785&permissions=0&scope=bot
-
+I DO NOT OWN THE CODING INSIDE THE BOT!! i forked from https://github.com/PlatinumFT/Miyano-v2, all credits go to them <3
 
 The prefix is, `pt;`. yes you can change the prefix, `pt;prefix set (prefix symbol you want)`
 https://cdn.discordapp.com/attachments/464173540166598678/503672789522448405/Look_at_this.JPG
