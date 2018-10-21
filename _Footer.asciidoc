@@ -2,3 +2,4 @@ How to invite the bot? Use this link, https://discordapp.com/oauth2/authorize?cl
 
 
 The prefix is, `pt;`. yes you can change the prefix, `pt;prefix set (prefix symbol you want)`
+https://cdn.discordapp.com/attachments/464173540166598678/503672789522448405/Look_at_this.JPG
