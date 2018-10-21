@@ -3,5 +3,6 @@ I DO NOT OWN THE CODING INSIDE THE BOT!! i forked from https://github.com/Platin
 
 The prefix is, `pt;`. yes you can change the prefix, `pt;prefix set (prefix symbol you want)`
 https://cdn.discordapp.com/attachments/464173540166598678/503672789522448405/Look_at_this.JPG
+
 Full image of the help command
 https://cdn.discordapp.com/attachments/464173540166598678/503673817718063117/Miyano_Help.JPG
